@@ -1,0 +1,16 @@
+{
+  "name": "simulacion-serverless",
+  "version": "1.0.0",
+  "description": "Proyecto backend de simulacion de serverless",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node index.js"
+  },
+  "author": "Snaijder Vargas",
+  "type":"module",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
